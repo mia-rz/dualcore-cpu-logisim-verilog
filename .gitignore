@@ -1,0 +1,13 @@
+# Vivado / build artifacts
+**/.Xil/
+**/*.jou
+**/*.log
+**/*.str
+**/*.cache/
+**/*.runs/
+**/*.hw/
+**/*.ip_user_files/
+
+# OS
+.DS_Store
+Thumbs.db
